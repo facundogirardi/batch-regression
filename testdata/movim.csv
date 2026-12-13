@@ -1,0 +1,7 @@
+# Diseño de MOVIM (LRECL 52). Columnas: campo,desde,longitud,tipo[,decimales[,signo]]
+campo,desde,longitud,tipo,decimales,signo
+CUENTA,1,10,X
+FECHA-PROC,11,8,9
+IMPORTE,19,13,9,2,s
+TIPO,32,1,X
+DESCRIPCION,33,20,X
